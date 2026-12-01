@@ -1,0 +1,104 @@
+# What you are hunting for. Edit freely.
+experience_max_years: 3        # postings asking for more than this are penalised
+accept_locations:              # a job passes if its location text contains any of these
+  - india
+  - bangalore
+  - bengaluru
+  - hyderabad
+  - pune
+  - mumbai
+  - delhi
+  - gurgaon
+  - gurugram
+  - noida
+  - chennai
+  - remote
+  - worldwide
+  - anywhere
+  - apac
+  - asia
+reject_phrases:                # location / eligibility text that rules you out
+  - us only
+  - usa only
+  - u.s. only
+  - united states only
+  - us citizens
+  - must be located in the us
+  - must reside in the us
+  - eu only
+  - europe only
+  - uk only
+  - canada only
+  - security clearance
+senior_title_words: [senior, staff, principal, lead, manager, director, head of, architect, vp, sr.]
+
+tracks:
+  backend:
+    resume: resumes/Harsh_Barai_Backend_Engineer.docx
+    title_words: [backend, back-end, back end, api, server, node, platform, software engineer, sde]
+    keywords:        # word: weight
+      node.js: 3
+      nodejs: 3
+      express: 3
+      rest: 2
+      api: 2
+      prisma: 4
+      sql: 3
+      postgres: 3
+      postgresql: 3
+      mysql: 2
+      typescript: 2
+      python: 2
+      microservices: 1
+      redis: 1
+      docker: 1
+      llm: 2
+      rag: 2
+      openai: 1
+      authentication: 1
+  fullstack:
+    resume: resumes/Harsh_Barai_Full_Stack_Engineer.docx
+    title_words: [full stack, full-stack, fullstack, software engineer, web developer, frontend, react, next.js, sde, mern]
+    keywords:
+      next.js: 4
+      nextjs: 4
+      react: 3
+      react native: 3
+      typescript: 3
+      node.js: 3
+      express: 2
+      prisma: 3
+      sql: 2
+      tailwind: 1
+      framer: 1
+      full stack: 2
+      full-stack: 2
+      mern: 2
+      llm: 2
+      ai: 1
+      rest: 1
+      graphql: 1
+  data:
+    resume: resumes/Harsh_Barai_Data_Analyst_Scientist.docx
+    title_words: [data analyst, data scientist, analytics, data engineer, machine learning, ml engineer, ai engineer, bi, business analyst]
+    keywords:
+      python: 4
+      sql: 4
+      pandas: 3
+      numpy: 2
+      scikit-learn: 2
+      machine learning: 3
+      statistics: 2
+      tableau: 2
+      power bi: 2
+      dashboard: 1
+      etl: 2
+      data analysis: 3
+      data analyst: 3
+      llm: 2
+      nlp: 2
+      visualization: 1
+      excel: 1
+
+# Words counted by `insights` (what skills do postings actually ask for?)
+skills_universe: [python, sql, javascript, typescript, react, next.js, node.js, express, prisma, postgres, mysql, mongodb, docker, kubernetes, aws, azure, gcp, git, rest, graphql, redis, kafka, pandas, numpy, scikit-learn, tensorflow, pytorch, llm, rag, openai, langchain, tableau, power bi, excel, spark, airflow, react native, tailwind, java, go, c++, linux, ci/cd, testing, microservices]

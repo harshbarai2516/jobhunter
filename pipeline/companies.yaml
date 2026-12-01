@@ -1,0 +1,17 @@
+# Startups and companies whose careers pages run on a public applicant-tracking board.
+# These boards publish jobs as open JSON, which is allowed and stable.
+#
+# How to find a slug (30 seconds each): open the company's careers page and look at the URL.
+#   boards.greenhouse.io/<slug>   or   job-boards.greenhouse.io/<slug>   -> greenhouse
+#   jobs.lever.co/<slug>                                                 -> lever
+#   jobs.ashbyhq.com/<slug>                                              -> ashby
+# A wrong slug is harmless: it is reported as "not found" and skipped.
+#
+# Target list ideas: Wellfound (wellfound.com), YC "Work at a Startup", the
+# "Startup India" and Inc42 funding lists, and any startup that raised money in
+# the last 12 months. Newly funded startups are hiring and get fewer applicants.
+greenhouse:
+  - stripe          # example only (large company), delete if you like
+  - cloudflare      # example only
+lever: []
+ashby: []

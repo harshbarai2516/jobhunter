@@ -1,0 +1,289 @@
+# YOUR ANSWER BANK. Edit this file once, reuse it for every application.
+#
+# How it works
+#   * Each entry has a `default` answer. `backend`, `fullstack` and `data` are optional
+#     overrides used when the job matches that track.
+#   * Tokens are filled automatically: {name} {company} {role} {portfolio} {github} {email}
+#   * [[double brackets]] = a fact only YOU know. Write it once here and it is done for every job.
+#   * `tip` lines are advice for you; they are printed under the answer and never sent.
+#
+# Get the whole bank as one paste-ready file:   python pipeline/jobhunt.py answers
+# Get answers tailored to one job:              python pipeline/jobhunt.py kit <job id>
+# Ask any question (best matching answer):      python pipeline/jobhunt.py ask "Why should we hire you?"
+#
+# RULE: never claim anything you cannot explain in an interview.
+
+tell_me_about_yourself:
+  q: Tell me about yourself
+  alt: ["Introduce yourself", "Walk me through your background", "Give us a short introduction"]
+  default: >-
+    I'm {name}, a developer with a B.Tech from Pune University. What I enjoy most is taking a
+    product from idea to something real people can use: designing the screens, building the API and
+    database behind them, and deploying it. My main tools are Next.js and React on the front end and
+    Node.js, Express, Prisma and SQL on the back end, plus Python and data structures and algorithms.
+    Recently I [[one line: the project you are proudest of and what it does]]. Now I'm looking for a
+    role where I can [[what you want: own features end to end / learn from senior engineers / work on AI products]],
+    and {company} stands out because [[one specific reason]].
+  backend: >-
+    I'm {name}, a developer with a B.Tech from Pune University, and backend is where I do my best
+    work: REST APIs in Node.js and Express, relational data with SQL and Prisma, and LLM features
+    behind clean service boundaries. I like owning a feature from the schema to the deployed endpoint.
+    Recently I [[one line: your best backend project and one number]]. I'm looking for a team where I
+    can [[what you want]], and {company} stands out because [[one specific reason]].
+  fullstack: >-
+    I'm {name}, a full-stack developer with a B.Tech from Pune University. I build the whole product:
+    the interface in Next.js and React, the API in Node.js and Express, and the data layer in Prisma and
+    SQL, and I've added AI features like streaming chat on top. Recently I [[one line: your best
+    full-stack project and what it does]]. I'm looking for a team where I can [[what you want]], and
+    {company} stands out because [[one specific reason]].
+  data: >-
+    I'm {name}, a developer with a B.Tech from Pune University who is strongest where code meets data:
+    Python and SQL to collect, clean and analyse it, and Next.js to present the result so people can
+    use it. Recently I [[one line: your best data project, the question and the answer you found]].
+    I'm looking for a role where I can [[what you want]], and {company} stands out because [[one specific reason]].
+
+about_me_50_words:
+  q: Short bio (about 50 words) for forms and profiles
+  alt: ["Tell us a bit about yourself (short)", "Professional summary", "Bio"]
+  default: >-
+    Developer (B.Tech, Pune University) who builds products end to end: Next.js and React interfaces,
+    Node.js and Express APIs, Prisma and SQL data layers, with AI features where they help. I like
+    clean structure, fast pages and shipping things people use. Open to roles in India and remote.
+  data: >-
+    Developer (B.Tech, Pune University) who turns raw data into answers with Python and SQL, and builds
+    the interface to present them. I like clear findings, clean code and shipping things people use.
+    Open to roles in India and remote.
+
+about_me_150_words:
+  q: About me (LinkedIn, Wellfound or portfolio bio, about 150 words)
+  alt: ["About section", "Tell us more about you", "Write something about yourself"]
+  default: >-
+    I'm {name}, a developer from India with a B.Tech from Pune University. I build products end to end:
+    the interface people touch and the logic behind it. On the front end I work with Next.js, React,
+    TypeScript and Framer Motion; on the back end with Node.js, Express, Prisma and SQL; and I use
+    Python and data structures and algorithms when a problem needs it.
+
+    I care about three things: code organised so the next change is easy, pages that are fast and
+    accessible by default, and products shaped so they can grow. I've built [[one or two projects, one
+    line each, with a link]], and I'm adding AI features, such as retrieval over a user's own documents and
+    streaming chat, where they genuinely make a product better.
+
+    I'm looking for a team that [[what you want from a team]]. You can see my work at {portfolio} and {github}.
+
+why_this_role:
+  q: Why do you want to work at this company / in this role?
+  alt: ["Why {company}?", "Why do you want to join us?", "Why do you want to work here?", "Why us?", "What interests you about our company?", "Why are you interested in this position?", "What attracts you to this role?"]
+  default: >-
+    I'm drawn to {company} because [[one specific thing about their product, users or team, from their
+    site or posting]]. The {role} role fits how I work: I like owning a problem from the first sketch to
+    the deployed feature, and your stack ([[the tools named in the posting that you use]]) overlaps with
+    what I use every day. In my first month I'd aim to [[one concrete thing you could ship or fix]].
+  tip: This answer decides most applications. Spend 10 minutes on the company's site, blog and product, and make the double-bracket parts specific. Nothing generic.
+
+why_hire_me:
+  q: Why should we hire you?
+  alt: ["What makes you a good fit?", "What can you bring to the team?", "Why you?"]
+  default: >-
+    Because I can take a feature all the way through: schema, API, interface and deployment. I have shown
+    that by building [[your best end-to-end project]] myself. I write structured code that is easy to change,
+    I'm comfortable with data structures and algorithms so I can reason about performance and debug
+    properly, and I learn quickly: [[one example, e.g. picked up Prisma / RAG / React Native in N weeks and shipped X]].
+    I'm early in my career, so you'd get someone who is hungry to learn and treats code review as free teaching.
+  backend: >-
+    Because I can design and ship a backend end to end: REST APIs in Node.js and Express, a sound SQL
+    schema with Prisma, authentication and validation, and I've built [[your best backend project and one
+    number]]. I'm comfortable with data structures and algorithms, so I reason about performance and edge
+    cases. I'm early in my career and eager to learn from a strong team.
+  fullstack: >-
+    Because I can build the whole product: a fast Next.js interface, the API behind it, and the database
+    and deployment. I've shown that with [[your best full-stack project]]. I care about performance,
+    accessibility and clean structure, and I'm early in my career and eager to learn from a strong team.
+
+strengths:
+  q: What are your strengths?
+  alt: ["Tell us about your strengths", "What are you good at?"]
+  default: >-
+    First, ownership: I take a feature from idea to deployment, for example [[project and what you owned]].
+    Second, I learn by building: [[example of a technology you learned by shipping something with it]].
+    Third, structured thinking: practising data structures and algorithms trained me to break a big problem
+    into small, testable parts.
+
+weakness:
+  q: What is your weakness?
+  alt: ["What would you like to improve?", "Tell me about an area for growth"]
+  default: >-
+    [[A real, minor weakness]]. For example, early on I tended to [[e.g. spend too long polishing details before the
+    basics were shipped / take on too much myself instead of asking for review early]]. To manage it I now
+    [[a concrete habit: timebox work, ship a rough version first, ask for review early]], and it has helped: [[a result]].
+  tip: Pick a REAL weakness that is not a core job skill, show the habit you built to manage it, and give a result. Never say "I work too hard" or "I'm a perfectionist" with nothing behind it.
+
+biggest_project:
+  q: Tell me about a project you are proud of
+  alt: ["Describe your best project", "Walk me through a project", "What is the most challenging thing you have built?"]
+  default: >-
+    [[Project name]] is [[one-line what it does and for whom]]. I built it [[solo / with N people]] using
+    [[stack]]. The hardest part was [[the real technical problem]]; I solved it by [[what you tried and what worked]].
+    The result: [[a number: users, speed-up, tests, hours saved, accuracy]]. If I did it again I would
+    [[one honest improvement]]. You can see it at [[link]].
+  tip: Practise this one out loud for 90 seconds. Problem, what you built, the hard part, the result, what you would improve.
+
+hardest_bug:
+  q: Describe a difficult problem you solved
+  alt: ["Tell me about a bug you fixed", "Tell me about a challenge you overcame", "Describe a technical challenge"]
+  default: >-
+    While building [[project]], [[the symptom, e.g. the page froze / the API returned wrong data / the build failed]].
+    I narrowed it down by [[how: logs, isolating the component, reproducing it with a tiny test]], and found
+    the cause: [[root cause]]. I fixed it by [[fix]] and added [[a test or check]] so it would not come back.
+
+teamwork:
+  q: Tell me about working in a team
+  alt: ["Describe a time you worked with others", "How do you work in a team?"]
+  default: >-
+    In [[college project / internship / open source / hackathon]], I worked with [[N people]] on [[what]]. My
+    part was [[your role]]. We kept in sync by [[Git branches and pull requests / daily check-ins / shared tasks]].
+    One thing I learned is [[a real lesson about communicating or reviewing code]].
+
+conflict:
+  q: How do you handle disagreement or conflict?
+  alt: ["Tell me about a disagreement with a teammate", "What if you disagree with your manager?"]
+  default: >-
+    I try to make it about the problem, not the person. I ask what outcome each of us wants, put the options
+    side by side with their trade-offs, and if we still differ I try the smallest experiment that would settle it.
+    Once the team decides, I commit fully. For example, [[a real example, even a small one]].
+
+pressure_deadline:
+  q: How do you work under pressure or tight deadlines?
+  alt: ["Tell me about a tight deadline", "How do you prioritise?"]
+  default: >-
+    I cut the work down to the smallest version that is useful, build that first, and keep a list of what
+    comes next. I tell people early if something will slip rather than late. For example, [[a real example,
+    such as a hackathon, exam-period project or deadline]], where I [[what you did]].
+
+failure_learning:
+  q: Tell me about a failure and what you learned
+  alt: ["Tell me about a mistake you made", "Describe a time you failed"]
+  default: >-
+    [[A real mistake, e.g. I shipped without testing and broke X / I underestimated a task]]. It cost
+    [[the real consequence]]. I fixed it by [[what you did]], and since then I [[the habit you changed]].
+
+learning_new_tech:
+  q: How do you learn new technologies?
+  alt: ["Tell me about learning something quickly", "How do you keep up with technology?"]
+  default: >-
+    I learn by building something small and real with it. When I needed [[technology, e.g. Prisma / RAG / React Native]]
+    I read the official docs, built [[a small project]] in [[time]], and shipped it. Then I
+    wrote down what surprised me so I would remember it.
+
+how_do_you_use_ai:
+  q: How do you use AI tools in your work?
+  alt: ["What is your experience with AI?", "How do you use ChatGPT or Copilot when coding?", "What do you think of AI in development?"]
+  default: >-
+    I use AI assistants to speed up boilerplate, explore unfamiliar APIs and review my own code, but I read and
+    test every line I ship and I can explain all of it. I've also built AI features into products:
+    [[what you built, e.g. retrieval over documents with citations / a streaming chat interface]]. What I've
+    learned is that the hard parts are evaluation and failure cases, so I [[how you checked quality, e.g. tested 20 questions and measured accuracy]].
+  tip: Employers want to hear that you use AI well AND still understand your code. Be honest about both.
+
+career_goals:
+  q: Where do you see yourself in 1, 3 and 5 years?
+  alt: ["What are your career goals?", "Where do you want to be in five years?"]
+  default: >-
+    In a year, I want to be a reliable engineer on the team, shipping features independently and learning
+    the codebase deeply. In three, I want to own a significant part of the product and mentor newer people.
+    Beyond that, I'd like to grow into [[deep technical expertise in X / a tech-lead role]]. I'd like to build
+    that at a company like {company} where [[what you value there]].
+
+expected_salary:
+  q: What are your salary expectations?
+  alt: ["Expected CTC", "Current and expected compensation", "What salary are you looking for?"]
+  default: >-
+    I'm looking for a fair package for this role in [[city / remote]], and I'm flexible for the right team and
+    learning opportunity. Based on my research, I'm targeting [[your range, e.g. X-Y LPA]], and I'm happy to
+    discuss it once we've talked about the role.
+  tip: 'Research the company on AmbitionBox, Glassdoor, Levels.fyi or Wellfound first. Give a range you would be happy with, not one number. "Current CTC": if you are a fresher, write "Fresher / not applicable".'
+
+notice_period:
+  q: What is your notice period / when can you join?
+  alt: ["Availability", "When can you start?", "Joining date"]
+  default: >-
+    I'm available to join [[immediately / within N days / from DD Month]].
+
+relocation:
+  q: Are you open to relocating?
+  alt: ["Preferred work location", "Are you willing to work from the office?", "Hybrid or remote?"]
+  default: >-
+    [[Yes, I'm open to relocating to Bengaluru, Hyderabad, Pune or Delhi NCR / I'm based in CITY and prefer hybrid or remote]].
+
+remote_work:
+  q: Are you comfortable working remotely?
+  alt: ["Experience working remotely", "Can you work across time zones?"]
+  default: >-
+    Yes. I'm comfortable working independently, writing clearly in async channels, and keeping work visible
+    with small pull requests and regular updates. I can overlap with [[your time-zone availability, e.g. 3-4 hours of the US/EU morning]].
+
+work_authorization:
+  q: Are you authorised to work in this country?
+  alt: ["Work permit", "Visa status", "Right to work"]
+  default: >-
+    [[I am an Indian citizen based in India. / For roles outside India I can work remotely as a contractor from India, or I would need visa sponsorship.]]
+  tip: Answer exactly and honestly. Many remote roles are limited to certain countries; check before applying.
+
+how_did_you_hear:
+  q: How did you hear about us?
+  alt: ["Where did you find this job?", "Source"]
+  default: >-
+    [[Your real source: LinkedIn / Wellfound / your website / a referral from NAME / a Hacker News post]].
+
+why_no_experience:
+  q: You have little or no professional experience. Why should we consider you?
+  alt: ["You are a fresher", "how will you contribute?", "Do you have work experience?"]
+  default: >-
+    My experience is in building, not job titles: [[1-2 projects in a line each, with links]]. I've handled the
+    same problems a first-year engineer meets, such as schema design, API design, debugging and deployment,
+    on my own. I learn fast, I ask good questions, and I'm ready to put in the work to become useful quickly.
+
+tech_stack:
+  q: Describe your technical skills
+  alt: ["What technologies do you work with?", "Skills summary", "Tech stack"]
+  default: >-
+    Front end: Next.js, React, TypeScript, Tailwind CSS, Framer Motion, React Native. Back end: Node.js, Express.js,
+    REST APIs, Prisma, SQL. Languages: JavaScript, TypeScript, Python, SQL. Also: data structures and algorithms,
+    Git and GitHub, deployment on Vercel, and AI features with LLM APIs [[keep only what you can explain]].
+
+links_line:
+  q: Links (portfolio, GitHub, LinkedIn)
+  alt: ["Portfolio", "GitHub", "Website", "Links"]
+  default: >-
+    Portfolio: {portfolio} | GitHub: {github} | LinkedIn: [[your LinkedIn URL]]
+
+why_leaving_college_gap:
+  q: Any gap in your studies or career?
+  alt: ["Explain the gap", "Why the gap?"]
+  default: >-
+    [[If none, write "No gaps." If there is one, say what you did in it: learning, projects, health or family, in one honest line.]]
+
+anything_else:
+  q: Is there anything else you want us to know?
+  alt: ["Additional information", "Anything to add?"]
+  default: >-
+    I'd be glad to show a short demo of [[your best project]], or to complete a small take-home task so you can see
+    how I work. Thank you for considering me.
+
+questions_for_interviewer:
+  q: Questions to ask the interviewer
+  alt: ["Do you have any questions for us?"]
+  list:
+    - What would a successful first 90 days look like in this role?
+    - What does a typical week look like for the team, and how are decisions made?
+    - How do engineers get feedback and grow here? Is there mentorship or code review for new joiners?
+    - What is the hardest technical problem the team is working on right now?
+    - How do you ship: how often do you deploy, and how do you handle bugs in production?
+    - How is AI being used in the product or in the team's workflow?
+    - What do the best people on this team have in common?
+    - What are the next steps and timeline for this process?
+
+proof_line:
+  backend: "[[One sentence: the backend project you built, what it does, and one number (users, latency, tests, endpoints).]]"
+  fullstack: "[[One sentence: the full-stack product you built, what it does, and one number.]]"
+  data: "[[One sentence: the analysis you did, the question, the data size and the answer you found.]]"
+  default: "[[One sentence: your best project, what it does, and one number.]]"

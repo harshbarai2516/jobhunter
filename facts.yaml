@@ -1,0 +1,75 @@
+# ONE source of truth. Edit this file, then rebuild the résumés:
+#   python resumes/build_resumes.py
+# Anything written as [[like this]] is highlighted yellow in the résumé so
+# you cannot miss it. Delete the brackets once you have filled it in.
+# RULE: only write things you can defend in an interview.
+
+name: Harsh Barai
+email: harshbarai52@gmail.com          # confirm this is the one you want recruiters to use
+phone: "+91 95117 60254"
+city: "Hyderabad, India"               # [[confirm: Hyderabad or Nagpur]]
+github: github.com/harshbarai2516
+linkedin: "linkedin.com/in/harsh-barai-86abb5185"
+portfolio: "https://tinyurl.com/ykm9kcv5"
+
+education:
+  degree: "B.E"   # recruiters and ATS look for degree + branch
+  school: "Pune University"
+  years: "2024"
+  score: "CGPA 7.6"
+
+# Every skill you TRULY have and could discuss in an interview.
+skills_bank:
+  - JavaScript
+  - TypeScript
+  - Python
+  - SQL
+  - PostgreSQL
+  - MySQL
+  - Next.js
+  - React
+  - React Native
+  - Node.js
+  - Express.js
+  - REST APIs
+  - Prisma
+  - Redux Toolkit
+  - Framer Motion
+  - Tailwind CSS
+  - Git
+  - Data structures and algorithms
+
+dsa: "Solved 100+ problems on LeetCode"
+
+# Experience: internships, freelance, college club work, open source all count.
+experience:
+  - role: "Full-Stack Developer (Freelance)"
+    org: "Client projects, private repositories"
+    dates: "Dec 2025 - Oct 2026"
+    bullets:
+      - "Designed and built real-time casino-style and lottery web games for clients, including a 2D lottery game, roulette and a card game, with a Next.js frontend and an Express.js backend"
+      - "Implemented live gameplay with WebSockets so game state and results update in real time for connected players"
+      - "Worked with CI/CD pipelines using git to automate builds and deployments, and collaborated with other developers through GitHub"
+  - role: "Full-Stack Developer"
+    org: "RS-Software"
+    dates: "Aug 2025 – Nov 2025 (3 months)"
+    bullets:
+      - "Built web-based casino-style games end to end with Next.js and Express.js, working with the team's GitHub repositories"
+
+extra_projects: []
+
+# Completion certificates only. Fill month and link AFTER you finish the course;
+# delete an entry you do not complete. `tracks` is optional (default: all résumés).
+certifications:
+  - name: "Building with the Claude API"
+    issuer: "Anthropic Academy"
+    date: "Nov 2026"
+  - name: "Introduction to Model Context Protocol"
+    issuer: "Anthropic Academy"
+    date: "Nov 2026"
+    tracks: [Backend_Engineer, Full_Stack_Engineer]
+  - name: "AI Fluency: Framework and Foundations"
+    issuer: "Anthropic Academy"
+    date: "Nov 2026"
+    #link: "[[certificate link]]"
+    tracks: [Data_Analyst_Scientist]
