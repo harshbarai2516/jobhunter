@@ -1,0 +1,10 @@
+Dear hiring team,
+
+I'm applying for this role.
+
+I'm a full-stack developer who ships whole products: the Next.js and React interface, the Node.js and Express API behind it, and the Prisma and SQL data layer, with AI features.
+
+My resume is attached and my work is here. I'd welcome a short conversation, and I'm happy to demo a project or do a small task so you can see how I work.
+
+Thank you for your time,
+Harsh Barai

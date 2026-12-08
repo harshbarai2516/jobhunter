@@ -39,7 +39,7 @@ OPS_LIVE = "opsflow-nine-alpha.vercel.app"
 TRACKS = {
     "Backend_Engineer": {
         "title": "Backend Engineer",
-        "tagline": "Node.js · Express · TypeScript · PostgreSQL · Prisma · REST APIs",
+        "tagline": "Python · Express · TypeScript · PostgreSQL · Prisma · REST APIs",
         "summary": (
             "Backend-focused full-stack engineer with professional experience since August 2025 building "
             "real-time, multi-user web applications for clients. Develops Express.js and TypeScript APIs with "
